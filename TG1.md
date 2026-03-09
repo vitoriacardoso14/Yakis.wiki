@@ -158,7 +158,7 @@ O sistema informa erro e solicita nova tentativa.
 - Registrar ocorrência  
 - Consultar status  
 - Anexar evidências  
-- Visualizar ocorrências atribuídas  
+- Visualizar ocorrências
 - Atualizar status  
 - Registrar solução  
 
