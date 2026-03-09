@@ -162,5 +162,5 @@ O sistema informa erro e solicita nova tentativa.
 - Atualizar status  
 - Registrar solução  
 
-<img width="774" height="439" alt="image" src="https://github.com/user-attachments/assets/71fbb848-f4c4-4d87-b986-902e862ab964" />
+<img width="552" height="412" alt="TG1 drawio" src="https://github.com/user-attachments/assets/4b286305-c9f8-449c-888e-f00d5621bc4e" />
 
