@@ -82,7 +82,7 @@ Atributos:
 
 ## 1.3 Diagrama de Domínio (UML)
 
-<img width="631" height="652" alt="Dominio drawio" src="https://github.com/user-attachments/assets/4594376f-0876-4ec1-9291-2537435455e3" />
+<img width="621" height="546" alt="dominio drawio" src="https://github.com/user-attachments/assets/3ef2b1a9-5268-4690-a1f9-739c15fe6594" />
 
 ---
 
