@@ -122,28 +122,35 @@ Ocorrência registrada com status “Aberta” e número de protocolo gerado.
 
 ---
 
+### Descrição
+
+O usuário acessa o portal acadêmico e seleciona o módulo de gestão de ocorrências. O sistema apresenta as opções disponíveis e o usuário escolhe registrar uma nova ocorrência. O sistema exibe o formulário de cadastro e o usuário informa os dados necessários, como categoria, local e descrição. Em seguida, o usuário envia a solicitação e o sistema valida as informações, registra a ocorrência, gera um número de protocolo e apresenta a confirmação ao usuário.
+
+---
+
 ### Fluxo Principal
 
-1. Usuário acessa o Portal Acadêmico.
-2. Seleciona o módulo “Gestão de Ocorrências”.
-3. Escolhe a opção “Registrar Ocorrência”.
-4. O sistema apresenta formulário.
-5. Usuário informa categoria, local e descrição.
-6. Confirma envio.
-7. O sistema valida os dados.
-8. O sistema registra a ocorrência com status “Aberta”.
-9. O sistema gera número de protocolo.
-10. O sistema exibe confirmação ao usuário.
+1. O usuário acessa o portal acadêmico.
+2. O usuário acessa o módulo de gestão de ocorrências.
+3. O sistema apresenta as opções relacionadas às ocorrências.
+4. O usuário seleciona a opção de registrar ocorrência.
+5. O sistema exibe o formulário de cadastro.
+6. O usuário preenche os dados da ocorrência (categoria, local e descrição).
+7. O usuário envia a ocorrência.
+8. O sistema valida os dados informados.
+9. O sistema registra a ocorrência.
+10. O sistema gera o número de protocolo.
+11. O sistema apresenta a confirmação ao usuário.
 
 ---
 
 ### Fluxos Alternativos
 
-#### 5A – Dados incompletos
-O sistema solicita o preenchimento dos campos obrigatórios.
+### 3A – Consulta antes do registro
+Na etapa 3, o usuário pode optar por consultar ocorrências já registradas antes de decidir criar uma nova. O sistema apresenta a lista de ocorrências existentes. Após a consulta, o usuário pode retornar e iniciar o registro de uma nova ocorrência.
 
-#### 7A – Falha técnica
-O sistema informa erro e solicita nova tentativa.
+### 6A – Registro com anexo
+Durante o preenchimento do formulário, o usuário pode anexar arquivos (como imagens ou documentos) para complementar a ocorrência. O sistema associa o anexo ao registro.
 
 ---
 
