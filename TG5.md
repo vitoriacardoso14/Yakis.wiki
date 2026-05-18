@@ -3,7 +3,8 @@
 A visão de alto nível do Sistema de Gestão de Ocorrências foi elaborada utilizando o **Diagrama de Componentes**. Este artefato tem como objetivo representar a estrutura dos módulos do sistema e como eles interagem entre si, respeitando as responsabilidades e os princípios GRASP (como Alta Coesão e Baixo Acoplamento) definidos na TG4.
 ***
 
-![Diagrama de Componentes](<img width="417" height="372" alt="Diagrama de controles drawio" src="https://github.com/user-attachments/assets/5e072553-01b5-4f00-9f7b-90cadb88fa32" />)
+<img width="417" height="372" alt="Diagrama de controles drawio" src="https://github.com/user-attachments/assets/f6100bd8-0269-4ecd-83cf-1b2e38070bc4" />
+
 ***
 
 ## Módulos do Sistema e Justificativas de Conexão
