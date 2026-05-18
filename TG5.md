@@ -4,7 +4,7 @@ A visão de alto nível do Sistema de Gestão de Ocorrências foi elaborada util
 
 ***
 
-![Diagrama de Componentes](URL_DA_SUA_IMAGEM_AQUI)
+![Diagrama de Componentes](<img width="417" height="372" alt="image" src="https://github.com/user-attachments/assets/0c58f038-e9ff-45e4-a151-4adeadec7018" />)
 ***
 
 ## Módulos do Sistema e Justificativas de Conexão
