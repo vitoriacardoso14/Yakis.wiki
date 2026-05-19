@@ -4,7 +4,7 @@
 
 ## Módulos do Sistema e Justificativas de Conexão
 
-### 1. Conexões da Interface Web (Ponto de Entrada)
+### 1. Conexões da InterfaceSistema (Ponto de Entrada)
 
 A **InterfaceSistema** atua como o ponto de interação com o usuário (alunos e funcionários) e necessita de consumir os serviços de três módulos distintos para funcionar na sua totalidade:
 
