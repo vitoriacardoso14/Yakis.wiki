@@ -4,16 +4,14 @@
 
 ## Módulos do Sistema e Justificativas de Conexão
 
-A modularização apresentada foi desenhada para garantir um sistema escalável, com alta coesão e baixo acoplamento entre as suas partes. Abaixo detalham-se os motivos para cada uma das conexões representadas no diagrama.
-
 ### 1. Conexões da Interface Web (Ponto de Entrada)
 
-A **InterfaceWeb** atua como o ponto de interação com o usuário (alunos e funcionários) e necessita de consumir os serviços de três módulos distintos para funcionar na sua totalidade:
+A **InterfaceSistema** atua como o ponto de interação com o usuário (alunos e funcionários) e necessita de consumir os serviços de três módulos distintos para funcionar na sua totalidade:
 
-* **InterfaceWeb ➔ Autenticador:** * **Motivo da conexão:** Antes de qualquer ação no portal, a interface necessita de validar a identidade do usuário. Esta ligação permite que o *front-end* envie as credenciais para o módulo de autenticação, garantindo que o acesso é seguro e restrito a membros da comunidade académica.
-* **InterfaceWeb ➔ GerenciadorOcorrencias:**
+* **InterfaceSistema ➔ Autenticador:** * **Motivo da conexão:** Antes de qualquer ação no portal, a interface necessita de validar a identidade do usuário. Esta ligação permite que o *front-end* envie as credenciais para o módulo de autenticação, garantindo que o acesso é seguro e restrito a membros da comunidade académica.
+* **InterfaceSistema ➔ GerenciadorOcorrencias:**
     * **Motivo da conexão:** É a ligação principal do fluxo de negócio. A interface submete os dados preenchidos nos formulários (como a categoria, a descrição e o local do problema) para que o gestor processe e registe a nova ocorrência, bem como consome os dados para listar o histórico no tela.
-* **InterfaceWeb ➔ GerenciadorAnexos:**
+* **InterfaceSistema ➔ GerenciadorAnexos:**
     * **Motivo da conexão:** Para não sobrecarregar o tráfego da lógica principal de ocorrências, o envio (upload) de ficheiros de evidência (como fotografias ou documentos PDF) é feito diretamente da interface para um módulo especializado na gestão e receção de anexos.
 
 ### 2. Comunicação Interna de Negócio
