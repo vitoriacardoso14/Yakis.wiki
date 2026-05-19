@@ -1,6 +1,4 @@
-# TG5 – Visão de Alto Nível (Diagrama de Componentes)
-
-Para a elaboração da arquitetura de software do Sistema de Gestão de Ocorrências, optou-se por uma **visão de caixa-preta**, focada nos módulos macro de negócio. Este modelo abstrai os detalhes de implementação interna (como as camadas MVC ou Padrões GRASP específicos) para realçar a forma como os grandes subsistemas comunicam entre si através de interfaces fornecidas e requeridas (notação *Ball and Socket*).
+# TG5 – Diagrama de Componentes
 
 <img width="417" height="372" alt="Diagrama de controles drawio" src="https://github.com/user-attachments/assets/e704b374-aa3b-4842-b1ce-616d726751ea" /> 
 
