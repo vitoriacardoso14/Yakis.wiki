@@ -8,7 +8,8 @@
 
 A **InterfaceSistema** atua como o ponto de interação com o usuário (alunos e funcionários) e necessita de consumir os serviços de três módulos distintos para funcionar na sua totalidade:
 
-* **InterfaceSistema ➔ Autenticador:** * **Motivo da conexão:** Antes de qualquer ação no portal, a interface necessita de validar a identidade do usuário. Esta ligação permite que o *front-end* envie as credenciais para o módulo de autenticação, garantindo que o acesso é seguro e restrito a membros da comunidade académica.
+* **InterfaceSistema ➔ Autenticador:** 
+    * **Motivo da conexão:** Antes de qualquer ação no portal, a interface necessita de validar a identidade do usuário. Esta ligação permite que o *front-end* envie as credenciais para o módulo de autenticação, garantindo que o acesso é seguro e restrito a membros da comunidade académica.
 * **InterfaceSistema ➔ GerenciadorOcorrencias:**
     * **Motivo da conexão:** É a ligação principal do fluxo de negócio. A interface submete os dados preenchidos nos formulários (como a categoria, a descrição e o local do problema) para que o gestor processe e registe a nova ocorrência, bem como consome os dados para listar o histórico no tela.
 * **InterfaceSistema ➔ GerenciadorAnexos:**
