@@ -6,7 +6,7 @@ O diagrama abaixo ilustra o fluxo de dependências, que ocorre de forma unidirec
 
 ---
 
-## 🗺️ Diagrama de Pacotes (Arquitetura Lógica)
+## Diagrama de Pacotes (Arquitetura Lógica)
 
 <p align="center">
   <img width="565" src="https://github.com/user-attachments/assets/c342b924-d5de-4bb1-a8ae-57cd2c73dda6" alt="Diagrama de Pacotes - Arquitetura em Camadas" />
@@ -48,7 +48,7 @@ A base física e de software externa do sistema, responsável pela guarda real, 
 
 ---
 
-## 🧠 Racional da Escolha Arquitetural
+## Racional da Escolha Arquitetural
 
 A adoção deste modelo em camadas, estruturado estritamente segundo as diretrizes de design de software do material didático, garante que:
 1. **Manutenibilidade:** Modificações na interface (como o uso do Next.js) ou na persistência de dados não quebram nem impactam as regras de negócio centrais.
