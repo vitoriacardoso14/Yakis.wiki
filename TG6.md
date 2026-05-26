@@ -9,7 +9,7 @@ O diagrama abaixo ilustra o fluxo de dependências, que ocorre de forma unidirec
 ## Diagrama de Pacotes (Arquitetura Lógica)
 
 <p align="center">
-  <img width="565" src="https://github.com/user-attachments/assets/c342b924-d5de-4bb1-a8ae-57cd2c73dda6" alt="Diagrama de Pacotes - Arquitetura em Camadas" />
+  <img width="762" height="1356" alt="DiagramaDePacotesTG6 drawio" src="https://github.com/user-attachments/assets/51825056-72b5-4a65-aff7-4c27794af34e" />
 </p>
 
 ---
