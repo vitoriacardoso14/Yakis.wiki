@@ -14,7 +14,7 @@ O diagrama abaixo ilustra o fluxo de dependências, que ocorre de forma unidirec
 
 ---
 
-## 🏛️ Descrição das Camadas e Módulos da Arquitetura
+## Descrição das Camadas e Módulos da Arquitetura
 
 ### 1. Camada de Apresentação
 Responsável por interagir diretamente com o usuário final (alunos e funcionários) e renderizar as interfaces visuais, englobando as telas prototipadas na TG2.
