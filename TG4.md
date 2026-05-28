@@ -4,13 +4,13 @@ O diagrama de sequência de projeto foi elaborado a partir do caso de uso “Reg
 
 ---
 
-<img width="821" height="386" alt="diagramaSequencia drawio" src="https://github.com/user-attachments/assets/b1844b1b-4ba0-4e4f-8f62-a2d609f91f64" />
+<img width="711" height="382" alt="Diagrama sem nome drawio" src="https://github.com/user-attachments/assets/da15a96f-50ff-424a-a13a-0bcde410e140" />
 
 ---
 
 ### Controlador
 
-O padrão Controlador foi aplicado por meio da classe **OcorrenciaController**, responsável por receber as mensagens provenientes da interface do sistema e coordenar a execução do caso de uso.
+O padrão Controlador foi aplicado por meio da classe **OcorrenciaController**, responsável por receber as mensagens provenientes da interface, coordenar o fluxo do caso de uso e controlar também o processo de atualização das telas.
 
 De acordo com esse padrão, um objeto controlador deve representar o sistema, um subsistema ou um caso de uso. Nesse contexto, o **OcorrenciaController** atua como controlador do caso de uso “Registrar Ocorrência”.
 
